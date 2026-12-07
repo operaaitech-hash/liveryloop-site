@@ -1,0 +1,24 @@
+# LiveryLoop
+
+> LiveryLoop is a free iPhone app that connects everyone on a livery yard: yard managers, staff and horse owners see today's jobs, requests, medication sign-off, health visits, handover notes and a monthly statement per owner, in one app that keeps working on poor yard signal. UK first. App Store: https://apps.apple.com/gb/app/liveryloop/id6838914221
+
+## Site
+
+- [Home](https://liveryloop.app/): What LiveryLoop is and how it works
+- [Support](https://liveryloop.app/support): Support and common questions
+- [Privacy](https://liveryloop.app/privacy): Privacy policy
+- [Guides index](https://liveryloop.app/guides/): Every guide, comparison and feature page
+
+## Guides
+
+- [DIY, part or full livery? What each one actually includes](https://liveryloop.app/guides/diy-vs-part-vs-full-livery/): The real difference between DIY, assisted DIY, part, full, grass and working livery in the UK, what is usually included and left out, and how to choose.
+- [How much does livery cost in the UK? The figures, by type](https://liveryloop.app/guides/how-much-does-livery-cost-uk/): What grass, DIY, part and full livery cost per month in the UK according to the British Horse Society, what is usually on top, and how to compare two yards' prices properly.
+- [What should a livery contract include? The clauses that prevent disputes](https://liveryloop.app/guides/what-should-a-livery-contract-include/): The clauses a UK livery agreement needs, from what is included and who calls the vet to notice, deposits, unpaid fees and liability, with the BHS criteria and the law behind them.
+
+## Features
+
+- [Extras and billing: charged when the job is done, one statement a month](https://liveryloop.app/features/billing-and-statements/): How LiveryLoop writes a charge the moment a priced job is completed, lets owners approve and query it, and gives each owner one monthly statement, so the yard stops losing money on extras.
+- [Handover notes: nothing lost between shifts](https://liveryloop.app/features/handover-notes/): How LiveryLoop's Handover tab gives yard staff and managers a shared, prioritised list of notes that each person acknowledges, so the afternoon shift knows what the morning shift saw.
+- [Medication sign-off and health visits, on the horse's record](https://liveryloop.app/features/medication-and-health-visits/): How LiveryLoop records who gave which medication and when, logs vet, farrier, dentist and physio visits, sets the next due date and emails the owner a summary.
+- [Owner requests: ask the yard, get an answer, see it done](https://liveryloop.app/features/owner-requests/): How horse owners ask for a hack, extra feed or a change of turnout in LiveryLoop, how the yard approves or declines in one tap, and how the job lands on the day's list.
+- [The Today board: every horse's day on one screen](https://liveryloop.app/features/today-board/): How the LiveryLoop Today tab turns yard routines into a live list of jobs for staff, with medication due, owner requests and what is coming up.
