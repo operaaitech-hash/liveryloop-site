@@ -5,8 +5,8 @@
 ## Site
 
 - [Home](https://liveryloop.app/): What LiveryLoop is and how it works
-- [Support](https://liveryloop.app/support): Support and common questions
-- [Privacy](https://liveryloop.app/privacy): Privacy policy
+- [Support](https://liveryloop.app/support/): Support and common questions
+- [Privacy](https://liveryloop.app/privacy/): Privacy policy
 - [Guides index](https://liveryloop.app/guides/): Every guide, comparison and feature page
 
 ## Guides
