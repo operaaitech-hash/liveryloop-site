@@ -13,7 +13,13 @@
 
 - [DIY, part or full livery? What each one actually includes](https://liveryloop.app/guides/diy-vs-part-vs-full-livery/): The real difference between DIY, assisted DIY, part, full, grass and working livery in the UK, what is usually included and left out, and how to choose.
 - [How much does livery cost in the UK? The figures, by type](https://liveryloop.app/guides/how-much-does-livery-cost-uk/): What grass, DIY, part and full livery cost per month in the UK according to the British Horse Society, what is usually on top, and how to compare two yards' prices properly.
+- [How to run a livery yard profitably: where the money actually goes](https://liveryloop.app/guides/how-to-run-a-livery-yard-profitably/): How to run a livery yard at a profit: cost each box, price the labour in each package, bill every extra on the day, keep boxes full and stop bad debt early. With BHS cost figures and HMRC VAT rules.
 - [What should a livery contract include? The clauses that prevent disputes](https://liveryloop.app/guides/what-should-a-livery-contract-include/): The clauses a UK livery agreement needs, from what is included and who calls the vet to notice, deposits, unpaid fees and liability, with the BHS criteria and the law behind them.
+
+## Comparisons
+
+- [Livery yard spreadsheet template, and where a spreadsheet stops working](https://liveryloop.app/compare/liveryloop-vs-spreadsheet/): A free five-tab livery yard spreadsheet layout (horses, price list, extras log, statements, health dates), the billing formula, and where a spreadsheet breaks on a working yard.
+- [Livery yard WhatsApp group rules, and what to move out of the chat](https://liveryloop.app/compare/liveryloop-vs-whatsapp-and-paper/): Nine rules for a livery yard WhatsApp group that people actually follow, the WhatsApp setting that enforces the main one, and which yard jobs should never live in a chat.
 
 ## Features
 
