@@ -12,6 +12,8 @@
 ## Guides
 
 - [DIY, part or full livery? What each one actually includes](https://liveryloop.app/guides/diy-vs-part-vs-full-livery/): The real difference between DIY, assisted DIY, part, full, grass and working livery in the UK, what is usually included and left out, and how to choose.
+- [How do livery yards keep track of farrier visits? One due date per horse](https://liveryloop.app/guides/farrier-schedule-for-a-yard/): How a livery yard keeps track of farrier visits across every horse, how often horses need the farrier, what it costs, and who may legally shoe a horse in Great Britain.
+- [Horse records on a livery yard: passports, microchips and flu vaccinations](https://liveryloop.app/guides/horse-records-passport-vaccinations/): What the law requires for each horse on a UK yard (passport, microchip, ownership changes), the flu vaccination intervals since 2024, and how a yard keeps the dates straight.
 - [How much does livery cost in the UK? The figures, by type](https://liveryloop.app/guides/how-much-does-livery-cost-uk/): What grass, DIY, part and full livery cost per month in the UK according to the British Horse Society, what is usually on top, and how to compare two yards' prices properly.
 - [How to raise livery prices without losing owners, or breaking the contract](https://liveryloop.app/guides/how-to-raise-livery-prices/): How to put livery prices up on a UK yard: work from the box cost, give notice the owner can act on, what consumer law says about price rises, and the letter to send.
 - [How to run a livery yard profitably: where the money actually goes](https://liveryloop.app/guides/how-to-run-a-livery-yard-profitably/): How to run a livery yard at a profit: cost each box, price the labour in each package, bill every extra on the day, keep boxes full and stop bad debt early. With BHS cost figures and HMRC VAT rules.
@@ -21,6 +23,7 @@
 
 ## Comparisons
 
+- [LiveryLoop vs Horsepower: which fits your yard?](https://liveryloop.app/compare/liveryloop-vs-horsepower/): A fair comparison of LiveryLoop and Horsepower for livery yards: what each does, how each is priced, and the yards each one suits better.
 - [Livery yard spreadsheet template, and where a spreadsheet stops working](https://liveryloop.app/compare/liveryloop-vs-spreadsheet/): A free five-tab livery yard spreadsheet layout (horses, price list, extras log, statements, health dates), the billing formula, and where a spreadsheet breaks on a working yard.
 - [Livery yard WhatsApp group rules, and what to move out of the chat](https://liveryloop.app/compare/liveryloop-vs-whatsapp-and-paper/): Nine rules for a livery yard WhatsApp group that people actually follow, the WhatsApp setting that enforces the main one, and which yard jobs should never live in a chat.
 
