@@ -20,10 +20,12 @@
 - [Livery notice periods and deposits: what is normal, and what to put in writing](https://liveryloop.app/guides/livery-deposits-and-notice-periods/): There is no legal notice period for livery. What UK yards usually agree, when notice runs from, when a yard can end it sooner, and how deposits should work.
 - [Moving your horse to a new yard: the checklist, from first visit to first fortnight](https://liveryloop.app/guides/moving-your-horse-to-a-new-yard/): A checklist for moving your horse to a new livery yard, based on British Horse Society advice: what to look at, what to ask, when to give notice, what paperwork travels and how to settle them in.
 - [What should a livery contract include? The clauses that prevent disputes](https://liveryloop.app/guides/what-should-a-livery-contract-include/): The clauses a UK livery agreement needs, from what is included and who calls the vet to notice, deposits, unpaid fees and liability, with the BHS criteria and the law behind them.
+- [How to write a winter turnout rota for a livery yard (with a one-page example)](https://liveryloop.app/guides/winter-turnout-rota/): How a livery yard plans winter turnout: a winter field with the best drainage, turnout groups, a wet-day rule, hard standing at gateways and a written rota every owner can see, following British Horse Society advice.
 
 ## Comparisons
 
 - [LiveryLoop vs Horsepower: which fits your yard?](https://liveryloop.app/compare/liveryloop-vs-horsepower/): A fair comparison of LiveryLoop and Horsepower for livery yards: what each does, how each is priced, and the yards each one suits better.
+- [LiveryLoop vs LIVERYLive: which livery yard app fits your yard?](https://liveryloop.app/compare/liveryloop-vs-liverylive/): LiveryLoop and LIVERYLive compared for UK livery yards: pricing, owner requests, billing, card payments, rotas, arena hire, medication and health visits, and who each suits.
 - [Livery yard spreadsheet template, and where a spreadsheet stops working](https://liveryloop.app/compare/liveryloop-vs-spreadsheet/): A free five-tab livery yard spreadsheet layout (horses, price list, extras log, statements, health dates), the billing formula, and where a spreadsheet breaks on a working yard.
 - [Livery yard WhatsApp group rules, and what to move out of the chat](https://liveryloop.app/compare/liveryloop-vs-whatsapp-and-paper/): Nine rules for a livery yard WhatsApp group that people actually follow, the WhatsApp setting that enforces the main one, and which yard jobs should never live in a chat.
 
@@ -34,3 +36,7 @@
 - [Medication sign-off and health visits, on the horse's record](https://liveryloop.app/features/medication-and-health-visits/): How LiveryLoop records who gave which medication and when, logs vet, farrier, dentist and physio visits, sets the next due date and emails the owner a summary.
 - [Owner requests: ask the yard, get an answer, see it done](https://liveryloop.app/features/owner-requests/): How horse owners ask for a hack, extra feed or a change of turnout in LiveryLoop, how the yard approves or declines in one tap, and how the job lands on the day's list.
 - [The Today board: every horse's day on one screen](https://liveryloop.app/features/today-board/): How the LiveryLoop Today tab turns yard routines into a live list of jobs for staff, with medication due, owner requests and what is coming up.
+
+## LiveryLoop for
+
+- [LiveryLoop for yard owners and managers: running the day from one phone](https://liveryloop.app/for/yard-owners/): How a livery yard owner uses LiveryLoop: routines that write the job list, staff ticking jobs off with proof, requests approved in one tap, medication signed off, and extras charged as they happen.
