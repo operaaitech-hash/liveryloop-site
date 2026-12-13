@@ -18,12 +18,14 @@
 - [How to raise livery prices without losing owners, or breaking the contract](https://liveryloop.app/guides/how-to-raise-livery-prices/): How to put livery prices up on a UK yard: work from the box cost, give notice the owner can act on, what consumer law says about price rises, and the letter to send.
 - [How to run a livery yard profitably: where the money actually goes](https://liveryloop.app/guides/how-to-run-a-livery-yard-profitably/): How to run a livery yard at a profit: cost each box, price the labour in each package, bill every extra on the day, keep boxes full and stop bad debt early. With BHS cost figures and HMRC VAT rules.
 - [Livery notice periods and deposits: what is normal, and what to put in writing](https://liveryloop.app/guides/livery-deposits-and-notice-periods/): There is no legal notice period for livery. What UK yards usually agree, when notice runs from, when a yard can end it sooner, and how deposits should work.
+- [A livery owner is not paying. What can the yard actually do?](https://liveryloop.app/guides/livery-owner-not-paying/): The lawful steps for a UK livery yard when an owner stops paying: the contract, a Letter of Claim with 30 days to reply, notice, small claims, and why you cannot just keep or sell the horse.
 - [Moving your horse to a new yard: the checklist, from first visit to first fortnight](https://liveryloop.app/guides/moving-your-horse-to-a-new-yard/): A checklist for moving your horse to a new livery yard, based on British Horse Society advice: what to look at, what to ask, when to give notice, what paperwork travels and how to settle them in.
 - [What should a livery contract include? The clauses that prevent disputes](https://liveryloop.app/guides/what-should-a-livery-contract-include/): The clauses a UK livery agreement needs, from what is included and who calls the vet to notice, deposits, unpaid fees and liability, with the BHS criteria and the law behind them.
 - [How to write a winter turnout rota for a livery yard (with a one-page example)](https://liveryloop.app/guides/winter-turnout-rota/): How a livery yard plans winter turnout: a winter field with the best drainage, turnout groups, a wet-day rule, hard standing at gateways and a written rota every owner can see, following British Horse Society advice.
 
 ## Comparisons
 
+- [LiveryLoop vs At The Yard: office system or phone in the field?](https://liveryloop.app/compare/liveryloop-vs-at-the-yard/): How LiveryLoop compares with At The Yard for UK livery yards: invoicing, stock, facilities booking and client accounts on one side, a live job list with proof and owner visibility on the other.
 - [LiveryLoop vs Horsepower: which fits your yard?](https://liveryloop.app/compare/liveryloop-vs-horsepower/): A fair comparison of LiveryLoop and Horsepower for livery yards: what each does, how each is priced, and the yards each one suits better.
 - [LiveryLoop vs LIVERYLive: which livery yard app fits your yard?](https://liveryloop.app/compare/liveryloop-vs-liverylive/): LiveryLoop and LIVERYLive compared for UK livery yards: pricing, owner requests, billing, card payments, rotas, arena hire, medication and health visits, and who each suits.
 - [Livery yard spreadsheet template, and where a spreadsheet stops working](https://liveryloop.app/compare/liveryloop-vs-spreadsheet/): A free five-tab livery yard spreadsheet layout (horses, price list, extras log, statements, health dates), the billing formula, and where a spreadsheet breaks on a working yard.
@@ -39,4 +41,5 @@
 
 ## LiveryLoop for
 
+- [LiveryLoop for horse owners](https://liveryloop.app/for/horse-owners/): What a horse owner sees in LiveryLoop when their yard uses it: the horse's day as it happens with photos, requests the yard approves, medication and health records, and a monthly statement of extras.
 - [LiveryLoop for yard owners and managers: running the day from one phone](https://liveryloop.app/for/yard-owners/): How a livery yard owner uses LiveryLoop: routines that write the job list, staff ticking jobs off with proof, requests approved in one tap, medication signed off, and extras charged as they happen.
