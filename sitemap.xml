@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://liveryloop.app/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://liveryloop.app/support/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://liveryloop.app/privacy/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://liveryloop.app/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://liveryloop.app/support/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://liveryloop.app/privacy/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://liveryloop.app/guides/app-for-managing-a-livery-yard/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://liveryloop.app/features/billing-and-statements/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://liveryloop.app/guides/diy-vs-part-vs-full-livery/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://liveryloop.app/guides/do-i-need-a-licence-for-a-livery-yard/</loc><lastmod>2026-12-14</lastmod></url>
@@ -30,6 +31,6 @@
   <url><loc>https://liveryloop.app/guides/worming-programme-for-a-yard/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://liveryloop.app/guides/yard-health-and-safety-basics/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://liveryloop.app/for/yard-owners/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://liveryloop.app/guides/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://liveryloop.app/about/oliver/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://liveryloop.app/guides/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://liveryloop.app/about/oliver/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
