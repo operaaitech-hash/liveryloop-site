@@ -47,6 +47,7 @@ main{display:block}
 .index-hero h1{max-width:60rem}
 .tt-line{margin:16px 0 0;max-width:40rem;font-size:18px;line-height:1.55;color:rgba(244,239,230,.85)}
 .tt-badge{display:inline-block;margin-top:24px;text-decoration:none}.tt-badge img{display:block;height:54px;width:auto}.prose .tt-badge{margin-top:8px}
+.next-step{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:0 0 28px;padding:16px 20px;border:1px solid var(--line);background:#fbf8f2;border-radius:12px}.next-step p{flex:1 1 16rem;margin:0!important;font-size:15px!important;line-height:23px!important;color:var(--muted)!important}.prose .next-step .tt-badge{margin-top:0}.next-step .tt-badge img{height:50px}
 .tt-body{padding:40px 20px 96px}@media(min-width:768px){.tt-body{padding-inline:32px}}.tt-body .prose{margin-inline:auto}
 .index-body{padding:24px 20px 96px}@media(min-width:768px){.index-body{padding-inline:32px}}.index-group{padding:40px 0 8px}.index-group h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;font-size:32px;line-height:1;color:var(--forest)}.index-intro{margin:10px 0 20px;color:var(--muted);max-width:42rem;font-size:16px;line-height:26px}
 .index-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}@media(min-width:768px){.index-list{grid-template-columns:1fr 1fr}}
