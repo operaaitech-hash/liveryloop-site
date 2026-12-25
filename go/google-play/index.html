@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="UTF-8" /><meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Opening Google Play</title>
+<meta http-equiv="refresh" content="2;url=https://play.google.com/store/apps/details?id=app.liveryloop.android" />
+<style>body{margin:0;background:#0B2418;color:#F4EFE6;font:16px/1.5 "Hanken Grotesk",-apple-system,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}a{color:#C9B48C}</style>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);var src=(q.get("src")||"direct").replace(/[^a-z0-9_-]/gi,"").slice(0,80);
+  // Creator links (src=tiktok or tiktok-<creator>) reach Play as utm_source=tiktok; everything else as liveryloop.app.
+  var source=/^tiktok/i.test(src)?"tiktok":"liveryloop.app";
+  var url="https://play.google.com/store/apps/details?id=app.liveryloop.android"+"&referrer="+encodeURIComponent("utm_source="+source+"&utm_medium=web&utm_campaign="+src);
+  try{if(navigator.sendBeacon){navigator.sendBeacon("/go/beacon.txt","play="+src);}}catch(e){}
+  location.replace(url);
+})();
+</script></head>
+<body><p>Opening LiveryLoop on Google Play.<br /><a href="https://play.google.com/store/apps/details?id=app.liveryloop.android">Tap here if nothing happens</a>.</p><script src="/go.js" data-site="liveryloop" defer></script></body></html>

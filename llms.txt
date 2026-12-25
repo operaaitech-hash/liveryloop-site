@@ -1,6 +1,6 @@
 # LiveryLoop
 
-> LiveryLoop is a free iPhone app that connects everyone on a livery yard: yard managers, staff and horse owners see today's jobs, requests, medication sign-off, health visits, handover notes and a monthly statement per owner, in one app that keeps working on poor yard signal. UK first. App Store: https://apps.apple.com/gb/app/liveryloop/id6838914221
+> LiveryLoop is a free iPhone and Android app that connects everyone on a livery yard: yard managers, staff and horse owners see today's jobs, requests, medication sign-off, health visits, handover notes and a monthly statement per owner, in one app that keeps working on poor yard signal. UK first. App Store: https://apps.apple.com/gb/app/liveryloop/id6838914221 Google Play: https://play.google.com/store/apps/details?id=app.liveryloop.android
 
 ## Site
 
@@ -8,7 +8,7 @@
 - [Support](https://liveryloop.app/support/): Support and common questions
 - [Privacy](https://liveryloop.app/privacy/): Privacy policy
 - [Guides index](https://liveryloop.app/guides/): Every guide, comparison and feature page
-- [Seen LiveryLoop on TikTok?](https://liveryloop.app/tiktok/): LiveryLoop is the livery yard app for iPhone. Free to download, free for staff and horse owners. Get it on the App Store and see how it works.
+- [Seen LiveryLoop on TikTok?](https://liveryloop.app/tiktok/): LiveryLoop is the livery yard app for iPhone and Android. Free to download, free for staff and horse owners. Get it on the App Store or Google Play and see how it works.
 
 ## Guides
 
