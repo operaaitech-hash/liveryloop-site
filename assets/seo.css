@@ -15,8 +15,9 @@ h1,h2,h3{margin:0}
 .nav-pilot{padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;color:var(--forest);text-decoration:none;box-shadow:0 6px 18px -6px rgba(6,29,20,.5)}
 @media(min-width:1024px){.nav-links,.nav-actions{display:flex}.nav-mobile{display:none}}
 .nav-mobile summary{list-style:none;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;gap:5px;align-items:center;cursor:pointer;margin-right:-8px}.nav-mobile summary::-webkit-details-marker{display:none}.nav-mobile summary span{display:block;width:22px;height:2px;background:var(--cream)}
-.nav-mobile-panel{position:fixed;left:0;right:0;top:64px;bottom:0;background:var(--forest);padding:8px 20px 24px;display:flex;flex-direction:column;overflow:auto}
+.nav-mobile-panel{position:absolute;left:0;right:0;top:100%;height:calc(100vh - 100%);height:calc(100dvh - 100%);background:var(--forest);padding:8px 20px 24px;display:flex;flex-direction:column;overflow:auto}
 .nav-mobile-panel a{padding:16px 0;border-bottom:1px solid rgba(201,180,140,.1);font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--cream);text-decoration:none}.nav-mobile-dl{margin-top:24px;border:1px solid rgba(201,180,140,.3)!important;border-radius:999px;text-align:center;font-size:18px!important;padding:12px!important}
+.nav-mobile-panel a.nav-mobile-start{margin-top:12px;border-bottom:0;border-radius:999px;text-align:center;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:16px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--forest);padding:13px 12px}
 main{display:block}
 .article-hero{position:relative;overflow:hidden;background:var(--forest);color:var(--cream);padding:56px 0 48px}@media(min-width:768px){.article-hero{padding:88px 0 64px}}
 .hero-mark{pointer-events:none;position:absolute;right:-40px;top:20px;height:360px;width:auto;opacity:.07;mix-blend-mode:screen}
