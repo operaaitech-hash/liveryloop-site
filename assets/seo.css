@@ -63,6 +63,15 @@ main{display:block}
 .bunting{height:10px;width:128px;display:block}
 .foot-grid h2{margin:0 0 16px;font-family:"Barlow Condensed",sans-serif;font-size:14px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-light)}.foot-grid div>a{display:block;padding:5px 0;font-size:14px;color:rgba(244,239,230,.7);text-decoration:none}.foot-grid div>a:hover{color:var(--champagne)}
 .foot-legal{margin-top:56px;padding-top:32px;border-top:1px solid rgba(201,180,140,.1);font-size:12px}.foot-legal p{margin:0 0 8px}.foot-credit{color:rgba(244,239,230,.7);text-decoration:none}.foot-credit:hover{color:var(--champagne)}.foot-uk{font-family:"Barlow Condensed",sans-serif;font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)}
+/* Phones: the store badges after the opening answer show without scrolling (runner Standing site requirement 5). */
+@media(max-width:767px){
+.page-guide .article-hero,.page-comparison .article-hero,.page-feature .article-hero,.page-scenario .article-hero{padding:24px 0 22px}
+.page-guide .article-hero h1,.page-comparison .article-hero h1,.page-feature .article-hero h1,.page-scenario .article-hero h1{font-size:31px;line-height:1;margin-top:10px}
+.page-guide .byline,.page-comparison .byline,.page-feature .byline,.page-scenario .byline{margin-top:10px;font-size:13px}
+.page-guide .article-grid,.page-comparison .article-grid,.page-feature .article-grid,.page-scenario .article-grid{padding-top:22px}
+.page-guide .prose>p:first-child,.page-comparison .prose>p:first-child,.page-feature .prose>p:first-child,.page-scenario .prose>p:first-child{font-size:17px;line-height:1.5;margin-bottom:14px}
+.next-step{padding:12px 14px;gap:10px}.next-step .badges{order:-1;gap:8px}.next-step .tt-badge img{height:44px}.next-step p{flex-basis:100%;font-size:14px!important;line-height:21px!important}
+}
 .xp-hero .eyebrow a{color:inherit;text-decoration:none}.xp-hero .eyebrow a:hover{color:var(--cream)}
 .xp-hero .lead{margin-top:18px}
 .xp h2{scroll-margin-top:104px}
