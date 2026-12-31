@@ -1,0 +1,213 @@
+{
+ "name": "Livery extras prices at UK livery yards that publish a price list",
+ "source": "Public price lists of 39 UK livery yards, read by LiveryLoop. Totals only.",
+ "page": "https://liveryloop.app/livery-extras-prices/",
+ "method": "https://liveryloop.app/livery-extras-prices/method/",
+ "firstRead": "2026-12-31",
+ "lastRead": "2026-12-31",
+ "yards": 39,
+ "jobs": [
+  {
+   "job": "Turnout or bring-in",
+   "unit": "per trip",
+   "yards": 27,
+   "middlePrice": 3.4,
+   "middleHalf": [
+    2.25,
+    4
+   ],
+   "lowest": 1.5,
+   "highest": 6.5,
+   "bands": [
+    {
+     "band": "Under £2.50",
+     "yards": 7
+    },
+    {
+     "band": "£2.50 to £2.99",
+     "yards": 4
+    },
+    {
+     "band": "£3 to £3.49",
+     "yards": 3
+    },
+    {
+     "band": "£3.50 to £3.99",
+     "yards": 4
+    },
+    {
+     "band": "£4 to £4.49",
+     "yards": 5
+    },
+    {
+     "band": "£4.50 or more",
+     "yards": 4
+    }
+   ]
+  },
+  {
+   "job": "Muck out",
+   "unit": "per stable",
+   "yards": 19,
+   "middlePrice": 7,
+   "middleHalf": [
+    5,
+    9
+   ],
+   "lowest": 4.5,
+   "highest": 15,
+   "bands": [
+    {
+     "band": "Under £7",
+     "yards": 7
+    },
+    {
+     "band": "£7 to £7.99",
+     "yards": 6
+    },
+    {
+     "band": "£8 or more",
+     "yards": 6
+    }
+   ]
+  },
+  {
+   "job": "A day of full care",
+   "unit": "per day",
+   "yards": 16,
+   "middlePrice": 15,
+   "middleHalf": [
+    10,
+    18
+   ],
+   "lowest": 5.5,
+   "highest": 27,
+   "bands": [
+    {
+     "band": "Under £12",
+     "yards": 4
+    },
+    {
+     "band": "£12 to £13.99",
+     "yards": 3
+    },
+    {
+     "band": "£14 to £17.99",
+     "yards": 4
+    },
+    {
+     "band": "£18 or more",
+     "yards": 5
+    }
+   ]
+  },
+  {
+   "job": "Rug change",
+   "unit": "per change",
+   "yards": 12,
+   "middlePrice": 2,
+   "middleHalf": [
+    1.5,
+    3
+   ],
+   "lowest": 1,
+   "highest": 3.5,
+   "bands": [
+    {
+     "band": "Under £2",
+     "yards": 4
+    },
+    {
+     "band": "£2 to £2.49",
+     "yards": 4
+    },
+    {
+     "band": "£2.50 or more",
+     "yards": 4
+    }
+   ]
+  },
+  {
+   "job": "Holding for the farrier or vet",
+   "unit": "per visit",
+   "yards": 11,
+   "middlePrice": 10,
+   "middleHalf": [
+    8.5,
+    15
+   ],
+   "lowest": 5,
+   "highest": 18,
+   "bands": [
+    {
+     "band": "Under £10",
+     "yards": 3
+    },
+    {
+     "band": "£10 to £11.99",
+     "yards": 4
+    },
+    {
+     "band": "£12 or more",
+     "yards": 4
+    }
+   ]
+  },
+  {
+   "job": "Lunging",
+   "unit": "per session",
+   "yards": 13,
+   "middlePrice": 15,
+   "middleHalf": [
+    12,
+    20
+   ],
+   "lowest": 5,
+   "highest": 23,
+   "bands": [
+    {
+     "band": "Under £12.50",
+     "yards": 4
+    },
+    {
+     "band": "£12.50 to £19.99",
+     "yards": 3
+    },
+    {
+     "band": "£20 or more",
+     "yards": 6
+    }
+   ]
+  },
+  {
+   "job": "Trailer parking",
+   "unit": "per month",
+   "yards": 17,
+   "middlePrice": 20,
+   "middleHalf": [
+    15,
+    21.67
+   ],
+   "lowest": 10,
+   "highest": 108.33,
+   "bands": [
+    {
+     "band": "Under £15",
+     "yards": 4
+    },
+    {
+     "band": "£15 to £19.99",
+     "yards": 3
+    },
+    {
+     "band": "£20 to £24.99",
+     "yards": 6
+    },
+    {
+     "band": "£25 or more",
+     "yards": 4
+    }
+   ]
+  }
+ ]
+}

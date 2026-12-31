@@ -1,0 +1,8 @@
+job,unit,yards,middle_price_gbp,middle_half_from_gbp,middle_half_to_gbp,lowest_gbp,highest_gbp,first_read,last_read
+"Turnout or bring-in","per trip",27,3.4,2.25,4,1.5,6.5,2026-12-31,2026-12-31
+"Muck out","per stable",19,7,5,9,4.5,15,2026-12-31,2026-12-31
+"A day of full care","per day",16,15,10,18,5.5,27,2026-12-31,2026-12-31
+"Rug change","per change",12,2,1.5,3,1,3.5,2026-12-31,2026-12-31
+"Holding for the farrier or vet","per visit",11,10,8.5,15,5,18,2026-12-31,2026-12-31
+"Lunging","per session",13,15,12,20,5,23,2026-12-31,2026-12-31
+"Trailer parking","per month",17,20,15,21.67,10,108.33,2026-12-31,2026-12-31

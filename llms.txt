@@ -12,6 +12,16 @@
 - [Guides index](https://liveryloop.app/guides/): Every guide, comparison and feature page
 - [Seen LiveryLoop on TikTok?](https://liveryloop.app/tiktok/): LiveryLoop is the livery yard app for iPhone and Android. Staff and horse owners join free; the yard pays from £29 a month plus VAT, with 60 days free.
 
+## Livery extras prices
+
+Prices read from the public price lists of UK livery yards. Totals only: no yard is named.
+
+- [Livery extras prices](https://liveryloop.app/livery-extras-prices/): Turnout £3.40 a trip, muck out £7 a stable: middle prices from the public price lists of 39 UK livery yards, read 31 December 2026. Ranges and method.
+- [Turnout and bring-in prices at 27 livery yards](https://liveryloop.app/livery-extras-prices/turnout-or-bring-in/): Turning a horse out or bringing it in costs £1.50 to £6.50 a trip, middle price £3.40, on the price lists of 27 UK livery yards. Read 31 December 2026.
+- [Muck out prices at 19 livery yards](https://liveryloop.app/livery-extras-prices/muck-out/): A full muck out costs £4.50 to £15 a stable, middle price £7, on the price lists of 19 UK livery yards. Read 31 December 2026.
+- [How the livery extras prices are collected](https://liveryloop.app/livery-extras-prices/method/): Where the 39 yards came from, how each price was read and checked, what was left out and where the figures fall short. Prices first read on 31 December 2026.
+- [The figures as CSV](https://liveryloop.app/livery-extras-prices/data.csv): Middle price, middle half and range for each job
+
 ## Guides
 
 - [Is there an app for managing a livery yard? The UK options compared](https://liveryloop.app/guides/app-for-managing-a-livery-yard/): Yes. Five UK livery yard management apps compared on platforms, listed price, owner access, billing and trial, with the questions to settle before you pick one.
