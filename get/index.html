@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get LiveryLoop: your whole yard, in your pocket</title>
+<meta name="description" content="The app for livery yards, their staff and horse owners. Jobs, owner requests, medication and monthly bills in one place.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiveryLoop">
+<meta property="og:title" content="Get LiveryLoop: your whole yard, in your pocket">
+<meta property="og:description" content="The app for livery yards, their staff and horse owners. Jobs, owner requests, medication and monthly bills in one place.">
+<meta property="og:url" content="https://liveryloop.app/get/">
+<meta property="og:image" content="https://liveryloop.app/brand/get-share-v1.jpg">
+<meta property="og:image:secure_url" content="https://liveryloop.app/brand/get-share-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="940">
+<meta property="og:image:alt" content="LiveryLoop on two phones. Your whole yard. In your pocket.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get LiveryLoop: your whole yard, in your pocket">
+<meta name="twitter:description" content="The app for livery yards, their staff and horse owners. Jobs, owner requests, medication and monthly bills in one place.">
+<meta name="twitter:image" content="https://liveryloop.app/brand/get-share-v1.jpg">
+<meta name="theme-color" content="#0B2418">
+<link rel="icon" href="/favicon.ico">
+<style>html,body{height:100%;margin:0;background:#0B2418;color:#F4EFE6;font:16px/1.6 -apple-system,system-ui,sans-serif}body{display:grid;place-items:center;text-align:center}a{color:#C9B48C}</style>
+<script>
+(function () {
+  /* One link for every phone: iPhone and iPad to the App Store, Android to Google Play, a computer to the home page with both. ?src= is passed on, so downloads can be credited to where the link was shared. */
+  var src = (new URLSearchParams(location.search).get('src') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 80) || 'get';
+  var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /Android/i.test(ua);
+  var to = ios ? '/go/app-store/?src=' + src : android ? '/go/google-play/?src=' + src : '/?src=' + src + '#get-the-app';
+  location.replace(to);
+})();
+</script>
+</head>
+<body><p><a href="/go/app-store/">Get LiveryLoop on the App Store</a><br><a href="/go/google-play/">Get LiveryLoop on Google Play</a></p></body>
+</html>
